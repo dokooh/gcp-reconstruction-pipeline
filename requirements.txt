@@ -1,0 +1,11 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+opencv-python>=4.8
+open3d>=0.18
+laspy>=2.5
+scipy>=1.11
+tqdm>=4.65
+Pillow>=10.0
+nbformat>=5.9
+jupyterlab>=4.0
